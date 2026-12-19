@@ -61,19 +61,19 @@
 }
 
 .card-image.green {
-    background-image: url("images/green-tea.jpg");
+    background-image: url("../images/green-tea.jpg");
 }
 
 .card-image.black {
-    background-image: url("images/black-tea.jpg");
+    background-image: url("../images/black-tea.jpg");
 }
 
 .card-image.herbal {
-    background-image: url("images/herbal-tea.jpg");
+    background-image: url("../images/herbal-tea.jpg");
 }
 
 .card-image.fruit {
-    background-image: url("images/fruit-tea.jpg");
+    background-image: url("../images/fruit-tea.jpg");
 }
 
 .favorite {
