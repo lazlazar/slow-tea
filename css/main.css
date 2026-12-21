@@ -75,3 +75,34 @@
 .dots i:first-child {
     background: #596044;
 }
+
+.evening {
+    height: 364px;
+    border-radius: 18px;
+    background-image: linear-gradient(90deg, rgba(226, 224, 205, 0.93), rgba(226, 224, 205, 0.05)), url("../images/evening.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.evening-copy {
+    padding: 57px 30px;
+}
+
+.evening h2 {
+    font-size: 31px;
+    font-weight: normal;
+    line-height: 1.08;
+}
+
+.evening h2 span {
+    color: #85866b;
+}
+
+.evening p {
+    font-size: 18px;
+    font-style: italic;
+    line-height: 1.3;
+    margin-top: 25px;
+}
